@@ -1,5 +1,3 @@
-# Mekatik Cleaner
-
 Pembersih dan perbaikan Windows dengan tampilan grafis.
 
 1. Ekstrak seluruh isi zip.
